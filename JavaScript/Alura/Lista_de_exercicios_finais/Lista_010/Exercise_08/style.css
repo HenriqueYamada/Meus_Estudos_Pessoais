@@ -1,0 +1,20 @@
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 32px;
+}
+
+.banner-erro {
+  background: #ef4444;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  max-width: 420px;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}

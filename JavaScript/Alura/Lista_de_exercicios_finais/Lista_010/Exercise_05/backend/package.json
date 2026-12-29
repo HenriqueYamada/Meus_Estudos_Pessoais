@@ -1,0 +1,9 @@
+{
+  "name": "backend-receitas",
+  "version": "1.0.0",
+  "description": "Backend json-server para o Projeto CRUD #4 (Exercício 95)",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,40 @@
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 32px;
+}
+
+.banner-erro {
+  background: #ef4444;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  max-width: 480px;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 320px;
+}
+
+input, button {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+}
+
+button {
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 700;
+  cursor: pointer;
+}

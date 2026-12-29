@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.cabecalho {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 22px;
+}
+
+.badge {
+  display: inline-block;
+  background: #059669;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.cabecalho h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.cabecalho p {
+  color: #94a3b8;
+  font-size: 0.92rem;
+}
+
+.painel-resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.resumo-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-left: 4px solid #38bdf8;
+  border-radius: 10px;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resumo-card--valor {
+  border-left-color: #10b981;
+}
+
+.resumo-card--critico {
+  border-left-color: #ef4444;
+}
+
+.resumo-card span {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.resumo-card strong {
+  font-size: 1.4rem;
+}
+
+.banner-erro {
+  background: #7f1d1d;
+  color: #fecaca;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
+
+.form-secao {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.form-secao h2 {
+  font-size: 1.08rem;
+  margin-bottom: 14px;
+}
+
+.produto-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.form-grupo--cat {
+  max-width: 165px;
+}
+
+.form-grupo--num {
+  max-width: 130px;
+}
+
+.form-grupo label {
+  font-size: 0.82rem;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.form-grupo input,
+.form-grupo select {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 0.92rem;
+}
+
+.form-botoes {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  height: 40px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primario {
+  background: #10b981;
+  color: #022c22;
+}
+
+.btn-secundario {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.filtros-secao {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.input-busca {
+  flex: 1;
+  min-width: 240px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.92rem;
+}
+
+.select-filtro {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.92rem;
+}
+
+.mensagem-vazia {
+  background: #1e293b;
+  border: 1px dashed #475569;
+  border-radius: 10px;
+  padding: 28px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.lista-produtos {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 14px;
+}
+
+.card-produto {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-produto.critico {
+  border-color: #ef4444;
+}
+
+.produto-categoria {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: #0f172a;
+  color: #38bdf8;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.produto-nome {
+  font-size: 1.08rem;
+  margin-bottom: 6px;
+}
+
+.produto-detalhes {
+  color: #cbd5e1;
+  font-size: 0.88rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card-acoes {
+  display: flex;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #334155;
+}
+
+.botao-editar {
+  flex: 1;
+  background: #334155;
+  color: #f8fafc;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botao-excluir {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mural de Receitas Culinárias — CRUD #4</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script type="module" src="./js/api.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <span class="badge">Exercício 95 • CRUD #4</span>
+      <h1>Mural de Receitas Culinárias</h1>
+      <p>Arquitetura modular estilo <em>Memoteca</em> com <code>axios</code>, <code>json-server</code>, busca em tempo real e estado vazio.</p>
+    </header>
+
+    <section class="form-secao">
+      <h2>Adicionar ou Editar Receita</h2>
+      <form id="receita-form" class="receita-form">
+        <input type="hidden" id="receita-id" />
+
+        <div class="form-linha">
+          <div class="form-grupo">
+            <label for="receita-titulo">Nome da Receita</label>
+            <input
+              type="text"
+              id="receita-titulo"
+              placeholder="Ex.: Panqueca de Aveia"
+              required
+            />
+          </div>
+
+          <div class="form-grupo form-grupo--cat">
+            <label for="receita-categoria">Categoria</label>
+            <select id="receita-categoria" required>
+              <option value="Café">Café</option>
+              <option value="Almoço">Almoço</option>
+              <option value="Doces">Doces</option>
+              <option value="Lanches">Lanches</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grupo">
+          <label for="receita-ingredientes">Ingredientes</label>
+          <textarea
+            id="receita-ingredientes"
+            rows="3"
+            placeholder="Ex.: Aveia, banana, ovo, canela..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-botoes">
+          <button type="submit" id="botao-salvar" class="btn btn-primario">Salvar Receita</button>
+          <button type="button" id="botao-cancelar" class="btn btn-secundario">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="mural-secao">
+      <div class="mural-topo">
+        <h2>Minhas Receitas</h2>
+        <input
+          type="search"
+          id="busca-receita"
+          class="input-busca"
+          placeholder="Buscar por nome ou ingrediente..."
+        />
+      </div>
+
+      <div id="mensagem-vazia" class="mensagem-vazia" style="display: none;">
+        <p>Nenhuma receita no mural ainda. Compartilhe sua primeira receita acima!</p>
+      </div>
+
+      <ul id="lista-receitas" class="lista-receitas">
+        <!-- Os cards (<li class="card-receita" data-id="...">) devem ser renderizados aqui via ui.js -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "receitas": [
+    {
+      "id": "1",
+      "titulo": "Bolo de Cenoura",
+      "categoria": "Doces"
+    },
+    {
+      "id": "2",
+      "titulo": "Panqueca de Aveia",
+      "categoria": "Café"
+    }
+  ]
+}

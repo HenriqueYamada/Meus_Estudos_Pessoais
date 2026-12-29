@@ -1,0 +1,33 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Notebook Pro 15",
+      "categoria": "Notebooks",
+      "preco": 4800,
+      "quantidade": 5
+    },
+    {
+      "id": "2",
+      "nome": "Mouse Sem Fio",
+      "categoria": "Periféricos",
+      "preco": 150,
+      "quantidade": 18
+    },
+    {
+      "id": "3",
+      "nome": "Monitor 27 IPS",
+      "categoria": "Monitores",
+      "preco": 1450,
+      "quantidade": 3
+    },
+    {
+      "nome": "asdasdasd",
+      "categoria": "Periféricos",
+      "preco": 100,
+      "quantidade": 12,
+      "id": "y5kmO2sPKgI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

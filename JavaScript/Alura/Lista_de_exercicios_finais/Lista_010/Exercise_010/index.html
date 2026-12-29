@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Inventário Tech — Projeto Final (CRUD #5)</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script type="module" src="./js/Produto.js"></script>
+  <script type="module" src="./js/api.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <div>
+        <span class="badge">Exercício 100 • Projeto Final (CRUD #5)</span>
+        <h1>Gestor de Inventário Tech</h1>
+        <p>POO (<code>Produto.js</code>) + Módulos ES6 + CRUD HTTP (<code>axios</code>) + Filtros e Estatísticas.</p>
+      </div>
+    </header>
+
+    <section class="painel-resumo">
+      <div class="resumo-card">
+        <span>Total de Produtos</span>
+        <strong id="total-produtos">0</strong>
+      </div>
+      <div class="resumo-card resumo-card--valor">
+        <span>Valor Total em Estoque</span>
+        <strong id="valor-estoque">R$ 0.00</strong>
+      </div>
+      <div class="resumo-card resumo-card--critico">
+        <span>Estoque Crítico (&lt; 5 un.)</span>
+        <strong id="estoque-critico">0</strong>
+      </div>
+    </section>
+
+    <div id="banner-erro" class="banner-erro hidden" role="alert">
+      <!-- Mensagens de validação ou erro de rede serão exibidas aqui por 4 segundos -->
+    </div>
+
+    <section class="form-secao">
+      <h2>Cadastrar ou Atualizar Produto</h2>
+      <form id="produto-form" class="produto-form">
+        <input type="hidden" id="produto-id" />
+
+        <div class="form-grupo">
+          <label for="produto-nome">Nome do Produto</label>
+          <input
+            type="text"
+            id="produto-nome"
+            placeholder="Ex.: Notebook Pro 15"
+            required
+          />
+        </div>
+
+        <div class="form-grupo form-grupo--cat">
+          <label for="produto-categoria">Categoria</label>
+          <select id="produto-categoria" required>
+            <option value="Notebooks">Notebooks</option>
+            <option value="Periféricos">Periféricos</option>
+            <option value="Monitores">Monitores</option>
+            <option value="Redes">Redes</option>
+          </select>
+        </div>
+
+        <div class="form-grupo form-grupo--num">
+          <label for="produto-preco">Preço (R$)</label>
+          <input
+            type="number"
+            id="produto-preco"
+            step="0.01"
+            placeholder="0.00"
+            required
+          />
+        </div>
+
+        <div class="form-grupo form-grupo--num">
+          <label for="produto-quantidade">Quantidade</label>
+          <input
+            type="number"
+            id="produto-quantidade"
+            placeholder="0"
+            required
+          />
+        </div>
+
+        <div class="form-botoes">
+          <button type="submit" id="botao-salvar" class="btn btn-primario">Salvar</button>
+          <button type="button" id="botao-cancelar" class="btn btn-secundario">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="filtros-secao">
+      <input
+        type="search"
+        id="busca-produto"
+        class="input-busca"
+        placeholder="Buscar produto por nome..."
+      />
+      <select id="filtro-categoria" class="select-filtro">
+        <option value="Todas">Todas as Categorias</option>
+        <option value="Notebooks">Notebooks</option>
+        <option value="Periféricos">Periféricos</option>
+        <option value="Monitores">Monitores</option>
+        <option value="Redes">Redes</option>
+      </select>
+    </section>
+
+    <section class="lista-secao">
+      <div id="mensagem-vazia" class="mensagem-vazia" style="display: none;">
+        <p>Nenhum produto cadastrado no inventário.</p>
+      </div>
+
+      <ul id="lista-produtos" class="lista-produtos">
+        <!-- Os cards (<li class="card-produto" data-id="...">) devem ser renderizados aqui via ui.js -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

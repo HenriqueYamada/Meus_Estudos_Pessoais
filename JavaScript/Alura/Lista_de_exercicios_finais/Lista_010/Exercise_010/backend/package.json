@@ -1,0 +1,9 @@
+{
+  "name": "backend-inventario",
+  "version": "1.0.0",
+  "description": "Backend json-server para o Projeto Final CRUD #5 (Exercício 100)",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "license": "ISC"
+}

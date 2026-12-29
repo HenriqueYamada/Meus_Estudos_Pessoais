@@ -1,0 +1,16 @@
+{
+  "receitas": [
+    {
+      "id": "1",
+      "titulo": "Panqueca de Aveia",
+      "ingredientes": "1 banana madura, 2 colheres de aveia, 1 ovo, canela a gosto",
+      "categoria": "Café"
+    },
+    {
+      "id": "2",
+      "titulo": "Bolo de Cenoura Simples",
+      "ingredientes": "3 cenouras, 3 ovos, 2 xícaras de farinha, 1 xícara de açúcar, fermento",
+      "categoria": "Doces"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "receitas": [
+    {
+      "id": "1",
+      "titulo": "Bolo de Cenoura",
+      "ingredientes": "Cenoura, farinha, açúcar, ovos, chocolate"
+    },
+    {
+      "id": "2",
+      "titulo": "Panqueca de Aveia",
+      "ingredientes": "Aveia, banana, ovo, canela"
+    },
+    {
+      "id": "3",
+      "titulo": "Bolo de Milho",
+      "ingredientes": "Milho, leite, ovos, açúcar, fubá"
+    }
+  ]
+}
