@@ -1,0 +1,14 @@
+{
+  "itens": [
+    {
+      "id": "42",
+      "titulo": "Estudar Módulos ES6",
+      "descricao": "Separar api, ui e main."
+    },
+    {
+      "id": "43",
+      "titulo": "Praticar Fetch API",
+      "descricao": "Usar GET por ID para edição."
+    }
+  ]
+}

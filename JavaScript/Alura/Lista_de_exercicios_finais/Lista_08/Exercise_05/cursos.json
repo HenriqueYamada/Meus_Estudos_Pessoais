@@ -1,0 +1,5 @@
+[
+  { "id": 1, "titulo": "JavaScript para Web", "categoria": "Front-end", "cargaHoraria": 12 },
+  { "id": 2, "titulo": "Node.js Básico", "categoria": "Back-end", "cargaHoraria": 10 },
+  { "id": 3, "titulo": "CSS Flexbox e Grid", "categoria": "Front-end", "cargaHoraria": 8 }
+]

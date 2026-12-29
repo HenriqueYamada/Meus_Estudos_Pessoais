@@ -1,0 +1,12 @@
+{
+  "itens": [
+    {
+      "id": "15",
+      "titulo": "Item para excluir"
+    },
+    {
+      "id": "16",
+      "titulo": "Item que permanece"
+    }
+  ]
+}

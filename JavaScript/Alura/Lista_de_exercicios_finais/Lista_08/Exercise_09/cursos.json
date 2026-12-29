@@ -1,0 +1,6 @@
+[
+  { "id": 1, "titulo": "JS Moderno para Web", "categoria": "Front-end", "preco": 120.00 },
+  { "id": 2, "titulo": "React e JS Avançado", "categoria": "Front-end", "preco": 210.00 },
+  { "id": 3, "titulo": "Node.js e APIs", "categoria": "Back-end", "preco": 140.00 },
+  { "id": 4, "titulo": "CSS Grid e Flexbox", "categoria": "Front-end", "preco": 90.00 }
+]

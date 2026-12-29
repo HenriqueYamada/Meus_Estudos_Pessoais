@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca Pessoal — CRUD #2</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <div>
+        <span class="badge">Exercício 80 • CRUD #2</span>
+        <h1>Biblioteca Pessoal</h1>
+        <p>Carga inicial via <code>fetch("./livros.json")</code> + busca, filtros e CRUD em <code>localStorage</code>.</p>
+      </div>
+    </header>
+
+    <section class="painel-cadastro">
+      <h2>Adicionar Novo Livro</h2>
+      <form id="form-livro" class="form-livro">
+        <input type="text" id="input-titulo" placeholder="Título do livro" required />
+        <input type="text" id="input-autor" placeholder="Autor(a)" required />
+        <input type="text" id="input-categoria" placeholder="Categoria (ex.: Tecnologia)" required />
+        <select id="select-status">
+          <option value="Quero Ler">Quero Ler</option>
+          <option value="Lendo">Lendo</option>
+          <option value="Lido">Lido</option>
+        </select>
+        <button type="submit" class="btn btn-primario">Cadastrar Livro</button>
+      </form>
+    </section>
+
+    <section class="painel-filtros">
+      <input
+        type="search"
+        id="input-busca"
+        class="input-busca"
+        placeholder="Buscar por título ou autor..."
+      />
+      <div class="filtros-status">
+        <button type="button" class="btn-filtro active" data-status="Todos">Todos</button>
+        <button type="button" class="btn-filtro" data-status="Quero Ler">Quero Ler</button>
+        <button type="button" class="btn-filtro" data-status="Lendo">Lendo</button>
+        <button type="button" class="btn-filtro" data-status="Lido">Lido</button>
+      </div>
+    </section>
+
+    <p id="status-contagem" class="status-contagem"></p>
+
+    <ul id="lista-livros" class="lista-livros">
+      <!-- Os cards dos livros devem ser renderizados aqui via JavaScript -->
+    </ul>
+  </main>
+</body>
+</html>

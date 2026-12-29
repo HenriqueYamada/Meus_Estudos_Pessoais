@@ -1,0 +1,9 @@
+{
+  "name": "backend-despesas",
+  "version": "1.0.0",
+  "description": "Backend json-server para o Projeto CRUD #3 (Exercício 90)",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "license": "ISC"
+}

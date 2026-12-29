@@ -1,0 +1,13 @@
+{
+  "itens": [
+    {
+      "titulo": "asdasdasd",
+      "id": "idFjnYhWB58"
+    },
+    {
+      "titulo": "asdasdasdsdasd",
+      "id": "w8WLZLN2W8U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

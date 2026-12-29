@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "titulo": "Código Limpo",
+    "autor": "Robert C. Martin",
+    "categoria": "Tecnologia",
+    "status": "Lido"
+  },
+  {
+    "id": 2,
+    "titulo": "Entendendo Algoritmos",
+    "autor": "Aditya Bhargava",
+    "categoria": "Algoritmos",
+    "status": "Lendo"
+  },
+  {
+    "id": 3,
+    "titulo": "JavaScript: O Guia Definitivo",
+    "autor": "David Flanagan",
+    "categoria": "Programação",
+    "status": "Quero Ler"
+  },
+  {
+    "id": 4,
+    "titulo": "O Programador Pragmático",
+    "autor": "Andrew Hunt",
+    "categoria": "Carreira",
+    "status": "Quero Ler"
+  }
+]

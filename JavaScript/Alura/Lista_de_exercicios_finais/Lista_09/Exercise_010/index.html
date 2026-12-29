@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle de Despesas Pessoais — CRUD #3</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="module" src="./js/api.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <div>
+        <span class="badge">Exercício 90 • CRUD #3</span>
+        <h1>Controle de Despesas Pessoais</h1>
+        <p>Arquitetura modular ES6 (<code>api.js</code>, <code>ui.js</code>, <code>main.js</code>) com <code>fetch()</code> e <code>json-server</code>.</p>
+      </div>
+      <div class="resumo-total">
+        <span>Total de Despesas</span>
+        <strong id="total-despesas">R$ 0.00</strong>
+      </div>
+    </header>
+
+    <section class="form-secao">
+      <h2>Nova Despesa / Editar Despesa</h2>
+      <form id="despesa-form" class="despesa-form">
+        <input type="hidden" id="despesa-id" />
+
+        <div class="form-grupo">
+          <label for="despesa-descricao">Descrição</label>
+          <input
+            type="text"
+            id="despesa-descricao"
+            placeholder="Ex.: Conta de Luz"
+            required
+          />
+        </div>
+
+        <div class="form-grupo form-grupo--valor">
+          <label for="despesa-valor">Valor (R$)</label>
+          <input
+            type="number"
+            id="despesa-valor"
+            step="0.01"
+            min="0.01"
+            placeholder="0.00"
+            required
+          />
+        </div>
+
+        <div class="form-grupo form-grupo--cat">
+          <label for="despesa-categoria">Categoria</label>
+          <select id="despesa-categoria" required>
+            <option value="Moradia">Moradia</option>
+            <option value="Alimentação">Alimentação</option>
+            <option value="Transporte">Transporte</option>
+            <option value="Lazer">Lazer</option>
+            <option value="Outros">Outros</option>
+          </select>
+        </div>
+
+        <div class="form-botoes">
+          <button type="submit" id="botao-salvar" class="btn btn-primario">
+            Salvar
+          </button>
+          <button type="button" id="botao-cancelar" class="btn btn-secundario">
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="lista-secao">
+      <h2>Lançamentos</h2>
+
+      <div id="mensagem-vazia" class="mensagem-vazia" style="display: none;">
+        <p>Nenhuma despesa cadastrada ainda. Que tal adicionar a primeira?</p>
+      </div>
+
+      <ul id="lista-despesas" class="lista-despesas">
+        <!-- Os cards (<li data-id="...">) devem ser renderizados aqui via ui.js -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

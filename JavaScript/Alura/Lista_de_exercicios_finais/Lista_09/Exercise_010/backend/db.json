@@ -1,0 +1,17 @@
+{
+  "despesas": [
+    {
+      "id": "1",
+      "descricao": "Conta de Luz",
+      "valor": 200,
+      "categoria": "Moradia"
+    },
+    {
+      "id": "2",
+      "descricao": "Supermercado",
+      "valor": 420,
+      "categoria": "Alimentação"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
