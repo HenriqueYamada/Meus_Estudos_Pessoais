@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Despensa Inteligente — Lista de Compras (CRUD #1)</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <div class="cabecalho__titulo">
+        <span class="badge">Exercício 70 • CRUD #1</span>
+        <h1>Despensa Inteligente</h1>
+        <p>Organize sua lista de compras com persistência no <code>localStorage</code>.</p>
+      </div>
+      <button type="button" class="btn btn-primario btn-abrir-form">
+        + Adicionar Item
+      </button>
+    </header>
+
+    <form id="form-compra" class="form-compra hidden">
+      <div class="form-grupo">
+        <label for="input-nome">Produto</label>
+        <input
+          type="text"
+          id="input-nome"
+          placeholder="Ex.: Café em pó"
+          required
+        />
+      </div>
+      <div class="form-grupo form-grupo--qtd">
+        <label for="input-quantidade">Quantidade</label>
+        <input
+          type="text"
+          id="input-quantidade"
+          placeholder="Ex.: 2 un"
+          required
+        />
+      </div>
+      <button type="submit" class="btn btn-salvar">Salvar Item</button>
+    </form>
+
+    <section class="lista-secao">
+      <div class="lista-topo">
+        <h2>Itens da Lista</h2>
+        <div class="acoes-lista">
+          <button type="button" id="btn-remover-comprados" class="btn btn-secundario">
+            Remover Comprados
+          </button>
+          <button type="button" id="btn-limpar-lista" class="btn btn-perigo">
+            Limpar Lista
+          </button>
+        </div>
+      </div>
+
+      <ul id="lista-compras" class="lista-compras">
+        <!-- Os itens (<li>) devem ser renderizados aqui via JavaScript -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "Café em pó",
+    "quantidade": "2 un",
+    "comprado": false
+  },
+  {
+    "nome": "Leite integral",
+    "quantidade": "4 L",
+    "comprado": true
+  },
+  {
+    "nome": "Arroz tipo 1",
+    "quantidade": "5 kg",
+    "comprado": false
+  }
+]
