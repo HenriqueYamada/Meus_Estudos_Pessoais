@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <h1>Lista de compras</h1>
+    <p>Planeje o mercado e acompanhe quanto vai gastar.</p>
+  </header>
+
+  <main class="layout">
+    <aside class="lateral">
+      <section class="painel" aria-labelledby="form-titulo">
+        <h2 id="form-titulo">Adicionar item</h2>
+        <form id="form-item" autocomplete="off">
+          <input type="hidden" id="item-id" name="id">
+
+          <label for="item-nome">Nome do item</label>
+          <input type="text" id="item-nome" name="nome" required maxlength="60">
+
+          <div class="linha">
+            <div>
+              <label for="item-quantidade">Quantidade</label>
+              <input type="number" id="item-quantidade" name="quantidade" min="0.001" step="any" value="1" required>
+            </div>
+            <div>
+              <label for="item-preco">Preço unitário (R$)</label>
+              <input type="number" id="item-preco" name="preco" min="0" step="0.01" required>
+            </div>
+          </div>
+
+          <label for="item-categoria">Categoria</label>
+          <select id="item-categoria" name="categoria" required>
+            <option value="">Selecione</option>
+            <option value="Hortifruti">Hortifruti</option>
+            <option value="Açougue">Açougue</option>
+            <option value="Padaria">Padaria</option>
+            <option value="Laticínios">Laticínios</option>
+            <option value="Bebidas">Bebidas</option>
+            <option value="Limpeza">Limpeza</option>
+            <option value="Higiene">Higiene</option>
+            <option value="Outros">Outros</option>
+          </select>
+
+          <p id="form-erro" class="erro" role="alert" hidden></p>
+
+          <div class="acoes-form">
+            <button type="submit" id="btn-salvar" class="btn btn-primario">Adicionar item</button>
+            <button type="button" id="btn-cancelar" class="btn" hidden>Cancelar edição</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="painel resumo" aria-label="Resumo da lista" aria-live="polite">
+        <dl>
+          <div class="resumo-total"><dt>Total da lista</dt><dd id="resumo-total">R$ 0,00</dd></div>
+          <div><dt>Já no carrinho</dt><dd id="resumo-comprado">R$ 0,00</dd></div>
+          <div><dt>Itens</dt><dd id="resumo-itens">0</dd></div>
+        </dl>
+      </section>
+    </aside>
+
+    <section class="conteudo" aria-label="Itens da lista">
+      <div class="filtros">
+        <div>
+          <label for="filtro-busca">Buscar por nome</label>
+          <input type="search" id="filtro-busca">
+        </div>
+        <div>
+          <label for="filtro-categoria">Categoria</label>
+          <select id="filtro-categoria">
+            <option value="todas">Todas</option>
+            <option value="Hortifruti">Hortifruti</option>
+            <option value="Açougue">Açougue</option>
+            <option value="Padaria">Padaria</option>
+            <option value="Laticínios">Laticínios</option>
+            <option value="Bebidas">Bebidas</option>
+            <option value="Limpeza">Limpeza</option>
+            <option value="Higiene">Higiene</option>
+            <option value="Outros">Outros</option>
+          </select>
+        </div>
+        <div>
+          <label for="filtro-status">Status</label>
+          <select id="filtro-status">
+            <option value="todos">Todos</option>
+            <option value="pendentes">Pendentes</option>
+            <option value="comprados">Comprados</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="lista-vazia" class="vazio" hidden>Nenhum item para mostrar. Adicione um item ou mude os filtros.</p>
+
+      <ul id="lista-itens" class="lista">
+        <!--
+          Modelo de item (o ui.js deve gerar um <li> destes para cada Item).
+          Se o item estiver comprado, adicione a classe "comprado" ao <li>
+          e o atributo "checked" ao checkbox.
+          Dica: use delegação de eventos em #lista-itens e leia data-id e data-acao.
+
+          <li class="item comprado" data-id="1">
+            <input type="checkbox" class="item-check" data-acao="alternar"
+                   aria-label="Marcar Banana como comprado" checked>
+            <div class="item-info">
+              <span class="item-nome">Banana</span>
+              <span class="item-categoria">Hortifruti</span>
+              <span class="item-detalhe">
+                <span class="item-quantidade">6</span> ×
+                <span class="item-preco">R$ 0,90</span>
+              </span>
+            </div>
+            <strong class="item-subtotal">R$ 5,40</strong>
+            <div class="item-acoes">
+              <button type="button" class="btn btn-pequeno btn-editar" data-acao="editar">Editar</button>
+              <button type="button" class="btn btn-pequeno btn-excluir" data-acao="excluir">Excluir</button>
+            </div>
+          </li>
+        -->
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

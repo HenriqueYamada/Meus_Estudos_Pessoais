@@ -1,0 +1,45 @@
+{
+  "itens": [
+    {
+      "id": "1",
+      "nome": "Banana prata",
+      "quantidade": 6,
+      "preco": 0.9,
+      "categoria": "Hortifruti",
+      "comprado": true
+    },
+    {
+      "id": "2",
+      "nome": "Leite integral 1 L",
+      "quantidade": 4,
+      "preco": 5.49,
+      "categoria": "Laticínios",
+      "comprado": true
+    },
+    {
+      "id": "3",
+      "nome": "Pão francês",
+      "quantidade": 8,
+      "preco": 0.75,
+      "categoria": "Padaria",
+      "comprado": true
+    },
+    {
+      "id": "4",
+      "nome": "Detergente",
+      "quantidade": 2,
+      "preco": 2.79,
+      "categoria": "Limpeza",
+      "comprado": false
+    },
+    {
+      "id": "SM4yogx7fBE",
+      "nome": "Caixa de bombom",
+      "quantidade": 2,
+      "preco": 15,
+      "categoria": "Outros",
+      "comprado": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
